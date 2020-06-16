@@ -32,7 +32,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary_key          |
-| `owner_id   | integer   | not null, foreign_key          |
+| `owner_id`  | integer   | not null, foreign_key          |
 | `game_id`   | integer   | not null, indexed, foreign_key |
 | `purchased` | datetime  | not null                       |
 * `owner_id` references `users`
