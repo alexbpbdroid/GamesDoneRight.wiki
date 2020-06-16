@@ -1,0 +1,54 @@
+## `users`
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+## `games`
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `title`       | string    | not null, indexed, unique |
+| `price`       | integer   | not null                  |
+| `size`        | integer   | not null                  |
+| `description` | text      | not null                  |
+| `avg_rating`  | integer   | not null                  |
+| `esrb_rating` | string    | not null                  |
+| `developer`   | string    | not null                  |
+| `publisher`   | string    | not null                  |
+| `requirements`| text      | not null                  |
+* index on `title, unique: true`
+
+## `reviews`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `title`     | text      | not null                       |
+| `stars`     | integer   | not null                       |
+| `body`      | text      | not null                       |
+| `author_id` | integer   | not null, indexed, foreign_key |
+| `game_id`   | integer   | not null, indexed, foreign_key |
+| `date`      | date      | not null                       |
+* `author_id` references `users`
+* `game_id` references `games`
+* index on `author_id`
+* index on `game_id`
+
+## `shopping_cart`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `user_id`   | integer   | not null, indexed, foreign_key |
+| `product_id`| integer   | not null, indexed, foreign_key |
+| `quantity`  | integer   | not null                       |
+* `user_id` references `users`
+* `product_id` references `games`
+* index on `user_id`
+* index on `product_id`
