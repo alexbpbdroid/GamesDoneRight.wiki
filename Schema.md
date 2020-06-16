@@ -25,6 +25,7 @@
 | `publisher`   | string    | not null                  |
 | `requirements`| text      | not null                  |
 | `genre`       | string    | not null                  |
+| `released`    | date      | not null                  |
 * index on `title, unique: true`
 
 ## `reviews`
