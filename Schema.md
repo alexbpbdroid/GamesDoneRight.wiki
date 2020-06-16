@@ -52,3 +52,15 @@
 * `product_id` references `games`
 * index on `user_id`
 * index on `product_id`
+
+## `wishlist`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary_key          |
+| `user_id`   | integer   | not null, indexed, foreign_key |
+| `game_id`   | integer   | not null, indexed, foreign_key |
+| `quantity`  | integer   | not null                       |
+* `user_id` references `users`
+* `product_id` references `games`
+* index on `user_id`
+* index on `game_id`
