@@ -67,6 +67,17 @@
 * index on `user_id`
 * index on `product_id`
 
+## `shopping_carts_games`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary_key          |
+| `cart_id`   | integer   | not null, indexed, foreign_key |
+| `game_id`   | integer   | not null, indexed, foreign_key |
+* `cart_id` references `shopping_carts`
+* `game_id` references `games`
+* index on `cart_id`
+* index on `game_id`
+
 ## `wishlists`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
