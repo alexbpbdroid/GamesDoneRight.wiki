@@ -61,6 +61,6 @@
 | `game_id`   | integer   | not null, indexed, foreign_key |
 | `quantity`  | integer   | not null                       |
 * `user_id` references `users`
-* `product_id` references `games`
+* `game_id` references `games`
 * index on `user_id`
 * index on `game_id`
