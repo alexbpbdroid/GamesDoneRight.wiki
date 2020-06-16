@@ -28,6 +28,18 @@
 | `released`    | date      | not null                  |
 * index on `title, unique: true`
 
+## `user_library`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary_key          |
+| `owner_id   | integer   | not null, foreign_key          |
+| `game_id`   | integer   | not null, indexed, foreign_key |
+| `purchased` | datetime  | not null                       |
+* `owner_id` references `users`
+* `game_id` references `games`
+* index on `owner_id`
+* index on `game_id`
+
 ## `reviews`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
