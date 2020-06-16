@@ -28,7 +28,7 @@
 | `released`    | date      | not null                  |
 * index on `title, unique: true`
 
-## `user_library`
+## `libraries`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary_key          |
@@ -55,7 +55,7 @@
 * index on `author_id`
 * index on `game_id`
 
-## `shopping_cart`
+## `shopping_carts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
@@ -67,7 +67,7 @@
 * index on `user_id`
 * index on `product_id`
 
-## `wishlist`
+## `wishlists`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary_key          |
