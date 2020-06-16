@@ -7,6 +7,8 @@
 | `last_name`       | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -26,6 +28,8 @@
 | `requirements`| text      | not null                  |
 | `genre`       | string    | not null                  |
 | `released`    | date      | not null                  |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  |  datetime | not null                  |
 * index on `title, unique: true`
 
 ## `libraries`
@@ -34,7 +38,9 @@
 | `id`        | integer   | not null, primary_key          |
 | `owner_id`  | integer   | not null, foreign_key          |
 | `game_id`   | integer   | not null, indexed, foreign_key |
-| `purchased` | datetime  | not null                       |
+| `purchased` | date      | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `owner_id` references `users`
 * `game_id` references `games`
 * index on `owner_id`
@@ -50,6 +56,8 @@
 | `author_id` | integer   | not null, indexed, foreign_key |
 | `game_id`   | integer   | not null, indexed, foreign_key |
 | `date`      | date      | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `author_id` references `users`
 * `game_id` references `games`
 * index on `author_id`
@@ -62,6 +70,8 @@
 | `user_id`   | integer   | not null, indexed, foreign_key |
 | `product_id`| integer   | not null, indexed, foreign_key |
 | `quantity`  | integer   | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `user_id` references `users`
 * `product_id` references `games`
 * index on `user_id`
@@ -73,6 +83,8 @@
 | `id`        | integer   | not null, primary_key          |
 | `cart_id`   | integer   | not null, indexed, foreign_key |
 | `game_id`   | integer   | not null, indexed, foreign_key |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `cart_id` references `shopping_carts`
 * `game_id` references `games`
 * index on `cart_id`
@@ -85,6 +97,8 @@
 | `user_id`   | integer   | not null, indexed, foreign_key |
 | `game_id`   | integer   | not null, indexed, foreign_key |
 | `quantity`  | integer   | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `user_id` references `users`
 * `game_id` references `games`
 * index on `user_id`
