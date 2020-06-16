@@ -24,6 +24,7 @@
 | `developer`   | string    | not null                  |
 | `publisher`   | string    | not null                  |
 | `requirements`| text      | not null                  |
+| `genre`       | string    | not null                  |
 * index on `title, unique: true`
 
 ## `reviews`
