@@ -25,7 +25,7 @@
         id: 1,
         title: 'Tetris',
         description: "classic puzzle game",
-        avg_rating: 4.5
+        avg_rating: 4.5,
         esrb_rating: "E",
         developer: "",
         publisher: "",
