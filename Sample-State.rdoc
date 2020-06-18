@@ -8,7 +8,7 @@
         email: "alex123@gmail.com",
         review_ids: 1,
         game_ids: 1,
-        cart_id: 1
+        cart_id: 1,
       }
     },
     reviews: {
@@ -17,7 +17,7 @@
         title: "great game",
         body: "cool stuff",
         author_id: 1,
-        game_id: 1
+        game_id: 1,
       }
     },
     games: {
@@ -30,29 +30,29 @@
         developer: "",
         publisher: "",
         release_date: "",
-        genre: "Puzzle"
+        genre: "Puzzle",
       }
     },
     wishlists: {
       1: {
         id: 1,
-        game_id: 1
+        game_id: 1,
       }
     },
     shopping_carts: {
       1: {
         id: 1,
-        game_id: 1
+        game_id: 1,
       }
     },
   },
   ui: {
-    loading: true/false
+    loading: true/false,
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    shoppingErrors: ["Insufficient funds"]
+    shoppingErrors: ["Insufficient funds"],
   },
-  session: { currentUserId: 1 }
+  session: { currentUserId: 1 },
 };
 ```
