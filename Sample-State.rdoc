@@ -47,12 +47,12 @@
     },
   },
   ui: {
-    loading: true/false,
+    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
     shoppingErrors: ["Insufficient funds"],
   },
-  session: { currentUserId: 1 },
+  session: { currentUserId: 1 }
 };
 ```
