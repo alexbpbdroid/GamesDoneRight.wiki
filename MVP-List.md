@@ -10,12 +10,12 @@
 * Users can view a displayed games
 
 ### 4. Single game page (06/27/2020, 2 days)
-* ""
-* ""
+* Game information and media
+* Reviews
 
 ### 5. Cart and checkout (06/29/2020, 2 days)
-* ""
-* ""
+* List of games 
+* Payment / checkout
 
 ### 6. Profile page (07/1/2020, 2 days)
 * ""
