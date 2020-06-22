@@ -18,7 +18,7 @@
 * Payment / checkout
 
 ### 6. Profile page (07/1/2020, 2 days)
-* ""
-* ""
+* Browse owned games
+* Browse wishlist
 
 ### 7. Production README (07/2/2020, 0.5 days)
