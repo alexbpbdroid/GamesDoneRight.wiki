@@ -13,3 +13,15 @@ The following routes, defined in `App`, will render components after `NavBar` an
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/game/:id`
+    * `GameInfo`
+    * `GameReviews`
+* `/user/cart`
+    * `CartList`
+      * `CartItems`
+* `/user/library`
+    * `GameList`
+      * `Games`
+* `/user/wishlist`
+    * `WishList`
+      * `WishListItems`
