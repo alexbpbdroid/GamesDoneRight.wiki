@@ -39,6 +39,12 @@
         game_id: 1,
       }
     },
+    library: {
+      1: {
+        id: 1,
+        game_ids: 1
+      }
+    },
     shopping_carts: {
       1: {
         id: 1,
