@@ -1,6 +1,6 @@
 # GDR.com Design Documents
 
-Games Done Right
+[Games Done Right](https://github.com/alexbpbdroid/GamesDoneRight/wiki)
 
 * [MVP list](https://github.com/alexbpbdroid/GamesDoneRight/wiki/MVP-List)
 * [Schema](https://github.com/alexbpbdroid/GamesDoneRight/wiki/Schema)
