@@ -39,7 +39,7 @@
         game_id: 1,
       }
     },
-    library: {
+    libraries: {
       1: {
         id: 1,
         game_ids: 1
