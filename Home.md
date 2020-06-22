@@ -1,3 +1,5 @@
+Welcome to GamesDoneRight wiki!
+
 # GDR.com Design Documents
 
 [Games Done Right](https://github.com/alexbpbdroid/GamesDoneRight/wiki)
