@@ -6,9 +6,9 @@
         id: 1,
         username: "alex123",
         email: "alex123@gmail.com",
-        review_ids: 1,
-        game_ids: 1,
-        cart_id: 1,
+        reviewIds: 1,
+        gameIds: 1,
+        cartId: 1,
       }
     },
     reviews: {
@@ -16,8 +16,8 @@
         id: 1,
         title: "great game",
         body: "cool stuff",
-        author_id: 1,
-        game_id: 1,
+        authorId: 1,
+        gameId: 1,
       }
     },
     games: {
@@ -25,30 +25,30 @@
         id: 1,
         title: 'Tetris',
         description: "classic puzzle game",
-        avg_rating: 4.5,
-        esrb_rating: "E",
+        avgRating: 4.5,
+        esrbRating: "E",
         developer: "",
         publisher: "",
-        release_date: "",
+        releaseDate: "",
         genre: "Puzzle",
       }
     },
     wishlists: {
       1: {
         id: 1,
-        game_id: 1,
+        gameId: 1,
       }
     },
     libraries: {
       1: {
         id: 1,
-        game_ids: 1
+        gameIds: 1
       }
     },
-    shopping_carts: {
+    shoppingCarts: {
       1: {
         id: 1,
-        game_id: 1,
+        gameId: 1,
       }
     },
   },
@@ -56,8 +56,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect Username/Password combination"],
     shoppingErrors: ["Insufficient funds"],
+    signup: ["Invalid Username", "Invalid Email", "Invalid Password"]
   },
   session: { currentUserId: 1 }
 };
