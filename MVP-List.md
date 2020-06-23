@@ -10,15 +10,16 @@
 * Users can view a displayed games
 
 ### 4. Single game page (06/27/2020, 2 days)
-* Game information and media
-* Reviews
+* Users can view game information and media
+* Users can browse and leave reviews
+* Users can add game to wish list
 
 ### 5. Cart and checkout (06/29/2020, 2 days)
-* List of games 
-* Payment / checkout
+* Users can view their cart items
+* Users can choose payment option and checkout
 
 ### 6. Profile page (07/1/2020, 2 days)
-* Browse owned games
-* Browse wishlist
+* Users can browse their owned games
+* Users can browse wish list items
 
 ### 7. Production README (07/2/2020, 0.5 days)
