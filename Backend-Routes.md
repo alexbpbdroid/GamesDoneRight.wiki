@@ -11,14 +11,14 @@
 * `DELETE /api/session` - log out
 
 ### `games`
-* `GET /api/games` - returns games information
+* `GET /api/games` - returns game titles and price
+* `GET /api/games/:id` - returns games information
 
 ### `reviews`
-* `GET /api/reviews` - returns reviews of selected game (filtered by data/params)
 * `POST /api/reviews` - creates a review
 
 ### `wishlists`
-* `GET /api/users/:id/wishlist` - returns a games on user's wishlist
+* `GET /api/users/:id/wishlist` - returns all games on user's wishlist
 * `POST /api/users/:id/wishlist` - add game to user's wishlist
 
 ### `libraries`
