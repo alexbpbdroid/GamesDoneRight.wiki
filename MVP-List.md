@@ -15,10 +15,10 @@ GDR.com is a digital distribution platform with a curated selection of games, a 
 ### 4. Single game page (06/27/2020, 2 days)
 * Users can view game information and media
 * Users can browse and leave reviews
-* Users can add game to wish list
+* Users can add or remove game from wish list
 
 ### 5. Cart and checkout (06/29/2020, 2 days)
-* Users can view their cart items
+* Users can view and remove their cart items
 * Users can choose payment option and checkout
 
 ### 6. Profile page (07/1/2020, 2 days)
