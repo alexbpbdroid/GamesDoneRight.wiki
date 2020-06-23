@@ -1,3 +1,5 @@
+GDR.com is a digital distribution platform with a curated selection of games, a "you buy it, you own it" philosophy, and utmost care about customers.
+
 ### 1. Hosting on Heroku (06/22/2020)
 
 ### 2. New account creation, login, demo login (06/23/2020, 2 days)
