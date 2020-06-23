@@ -6,23 +6,20 @@
 * `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
 
-### `session`
+### `sessions`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
 ### `reviews`
-* `GET /api/reviews` - returns relevant review (filtered by data/params)
-* `GET /api/reviews/:id` - returns review
+* `GET /api/reviews` - returns reviews of selected game (filtered by data/params)
 * `POST /api/reviews` - creates a review
-* `PATCH /api/reviews/:id` - edit a review
-* `DELETE /api/reviews/:id` - remove a review
 
 ### `wishlists`
-* `GET /api/users/:id/wishlist` - returns a user's wishlist items
+* `GET /api/users/:id/wishlist` - returns a games on user's wishlist
 * `POST /api/users/:id/wishlist` - add game to user's wishlist
 
 ### `libraries`
-* `GET /api/users/:id/library` - returns a user's library items
+* `GET /api/users/:id/library` - returns a user's library of games
 * `POST /api/users/:id/library` - add game to user's library
 
 ### `shopping_carts`
