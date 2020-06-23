@@ -10,6 +10,9 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+### `games`
+* `GET /api/games` - returns games information
+
 ### `reviews`
 * `GET /api/reviews` - returns reviews of selected game (filtered by data/params)
 * `POST /api/reviews` - creates a review
