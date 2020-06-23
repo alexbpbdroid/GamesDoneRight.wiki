@@ -36,7 +36,7 @@
     wishlists: {
       1: {
         id: 1,
-        gameId: 1,
+        gameIds: 1,
       }
     },
     libraries: {
@@ -58,7 +58,8 @@
   errors: {
     login: ["Incorrect Username/Password combination"],
     shoppingErrors: ["Insufficient funds"],
-    signup: ["Invalid Username", "Invalid Email", "Invalid Password"]
+    signup: ["Invalid Username", "Invalid Email", "Invalid Password"],
+    reviews: ["Text field can't be empty"]
   },
   session: { currentUserId: 1 }
 };
