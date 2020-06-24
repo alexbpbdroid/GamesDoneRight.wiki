@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information
+* `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 
 ### `sessions`
@@ -12,7 +12,10 @@
 
 ### `games`
 * `GET /api/games` - returns game titles and price
-* `GET /api/games/:id` - returns games information
+* `GET /api/games/:id` - returns single game info
+
+### `genres`
+* `GET /api/genres` - returns information for games of select genres
 
 ### `reviews`
 * `POST /api/reviews` - creates a review
@@ -21,10 +24,5 @@
 * `GET /api/users/:id/wishlist` - returns all games on user's wishlist
 * `POST /api/users/:id/wishlist` - add game to user's wishlist
 
-### `libraries`
-* `GET /api/users/:id/library` - returns a user's library of games
-* `POST /api/users/:id/library` - add game to user's library
 
-### `shopping_carts`
-* `GET /api/users/:id/cart` - returns a user's cart items
-* `POST /api/users/:id/cart` - add game to user's cart
+
