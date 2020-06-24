@@ -32,6 +32,26 @@
 | `updated_at`  | datetime  | not null                  |
 * index on `title, unique: true`
 
+## `genres`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary_key          |
+| `genre`     | string    | not null, indexed, unique      |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
+* index on `genre`
+
+## `games_genres`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary_key          |
+| `game_id`   | integer   | not null, indexed, foreign_key |
+| `genre_id`  | integer   | not null, indexed, foreign_key |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
+* index on `game_id`
+* index on `genre_id`
+
 ## `libraries`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
