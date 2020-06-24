@@ -6,9 +6,8 @@
         id: 1,
         username: "alex123",
         email: "alex123@gmail.com",
-        reviewIds: 1,
-        gameIds: 1,
         cartId: 1,
+        wishlistId: 1
       }
     },
     reviews: {
@@ -17,7 +16,7 @@
         title: "great game",
         body: "cool stuff",
         authorId: 1,
-        gameId: 1,
+        gameId: 1
       }
     },
     games: {
@@ -27,28 +26,40 @@
         description: "classic puzzle game",
         avgRating: 4.5,
         esrbRating: "E",
-        developer: "",
-        publisher: "",
-        releaseDate: "",
-        genre: "Puzzle",
+        developer: "Electronic Arts",
+        publisher: "Electronic Arts",
+        releaseDate: "June 6, 1984"
       }
     },
-    wishlists: {
+    genre: {
       1: {
         id: 1,
-        gameIds: 1,
+        name: 'Puzzle'
+      },
+    },
+    gamesGenres: {
+      1: {
+        id: 1,
+        genreId: 1,
+        gameId: 1
+      },
+    },
+    wishlistItems: {
+      1: {
+        id: 1,
+        gameId: 1
       }
     },
-    libraries: {
+    libraryGames: {
       1: {
         id: 1,
-        gameIds: 1
+        gameId: 1
       }
     },
-    shoppingCarts: {
+    CartItems: {
       1: {
         id: 1,
-        gameId: 1,
+        gameId: 1
       }
     },
   },
