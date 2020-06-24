@@ -19,9 +19,6 @@ The following routes, defined in `App`, will render components after `NavBar` an
 * `/user/cart`
     * `CartList`
       * `CartItems`
-* `/user/library`
-    * `GameList`
-      * `Games`
 * `/user/wishlist`
     * `WishList`
       * `WishListItems`
