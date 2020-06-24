@@ -27,9 +27,9 @@
 | `publisher`   | string    | not null                  |
 | `requirements`| text      | not null                  |
 | `genre`       | string    | not null                  |
-| `released`    | date      | not null                  |
+| `released`    | datetime  | not null                  |
 | `created_at`  | datetime  | not null                  |
-| `updated_at`  |  datetime | not null                  |
+| `updated_at`  | datetime  | not null                  |
 * index on `title, unique: true`
 
 ## `libraries`
