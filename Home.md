@@ -2,7 +2,7 @@ Welcome to GamesDoneRight wiki!
 
 # GDR.com Design Documents
 
-[Games Done Right](https://github.com/alexbpbdroid/GamesDoneRight/wiki)
+[Games Done Right](https://gamesdoneright.herokuapp.com/#/) 
 
 * [MVP list](https://github.com/alexbpbdroid/GamesDoneRight/wiki/MVP-List)
 * [Schema](https://github.com/alexbpbdroid/GamesDoneRight/wiki/Schema)
