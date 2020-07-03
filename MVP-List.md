@@ -10,7 +10,6 @@ GDR.com is a digital distribution platform with a curated selection of games, a 
 ### 3. Store front page (06/25/2020, 2 days)
 * Users can use carousel of new and popular games
 * Users can view a displayed games
-* Users can search games or choose genre
 
 ### 4. Single game page (06/27/2020, 2 days)
 * Users can view game information and media
